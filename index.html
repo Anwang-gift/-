@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>恋与深空 - 官方主题页</title>
+    <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "PingFang SC", "Noto Sans SC", "苹方", sans-serif;
+        }
+
+        /* 全局天蓝色背景 */
+        body {
+            background: linear-gradient(to top, #b3d9ff, #e6f2ff, #f5f9ff);
+            color: #333;
+        }
+
+        /* 头部导航 */
+        header {
+            background-color: #89c2f3; /* 深蓝导航栏 */
+            padding: 1rem 0;
+            box-shadow: 0 2px 8px rgba(22, 22, 22, 0.1);
+        }
+
+        .nav-container {
+            width: 90%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-size: 1.1rem;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* 通用区块样式 */
+        section {
+            width: 90%;
+            margin: 3rem auto;
+            padding: 2rem;
+            background: rgb(252, 250, 250);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(177, 233, 250, 0.15);
+        }
+
+        section h2 {
+            color: #9fc6f1da;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+
+        /* 首页区块 */
+        .home-content {
+            text-align: center;
+            line-height: 1.7;
+            font-size: 1.0rem;
+        }
+        .home-content1 {
+            text-align: center;
+            line-height: 1.7;
+            font-size: 1.0rem;
+            font-weight: 700;     /* 标准加粗 */
+        }
+
+        /* 人物介绍网格 */
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .character-card {
+            background: #d0defae1;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .character-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .character-card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            cursor: pointer;
+        }
+
+        .character-card h3 {
+            color: #63a8fd;
+            margin-bottom: 0.5rem;
+        }
+
+        /* 图片展示画廊 */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: opacity 0.3s;
+            cursor: pointer;
+        }
+
+        .gallery-grid img:hover {
+            opacity: 0.85;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #4a90e2;
+            font-size: 0.9rem;
+        }
+
+        /* ========== 图片放大弹层样式 ========== */
+        .img-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            justify-content: center;
+            align-items: center;
+        }
+        .img-modal img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 8px;
+        }
+        .img-modal .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="恋与深空" style="height: 50px; vertical-align:middle;">
+            </div>
+            <nav>
+                <a href="#home">首页</a>
+                <a href="#characters">角色介绍</a>
+                <a href="#gallery">试听中心</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 首页区块 -->
+    <section id="home">
+        <h2>欢迎来到恋与深空</h2>
+        <div class="home-content">
+            <p>《恋与深空》是超现实3D沉浸恋爱互动手游，跨越光年，与你并肩。</p>
+            <p>五位宿命恋人，每一段相遇都是宇宙的温柔馈赠。</p>
+            <p>2034年，人类首次接收到来自宇宙深处的讯息。这段来自深空文明的讯息未被破译，却为世界带来了“Evol”————超进化人类</p>
+        </div>
+        <div class="home-content1">
+            <p>而你，一位神秘的深空猎人，将穿梭于重重危机之中，在危机与抉择中不断推进，逐步揭开隐藏在宇宙深处的真相。</p>
+        </div>
+    </section>
+
+    <!-- 人物介绍区块 -->
+    <section id="characters">
+        <h2>角色介绍</h2>
+        <div class="character-grid">
+            <!-- 沈星回 -->
+            <div class="character-card">
+                <img src="shenxinghui.png" alt="沈星回">
+                <h3>沈星回</h3>
+                <p>清冷炽光的深空猎人，菲罗斯星王子，Evol为光。外表冷淡，内心温柔，追逐自由与真相。</p>
+            </div>
+            <!-- 黎深 -->
+            <div class="character-card">
+                <img src="lishen.png" alt="黎深">
+                <h3>黎深</h3>
+                <p>冰系温柔的心脏外科医生，菲罗斯星永恒先知，Evol为冰。理性克制，唯独对你温柔。</p>
+            </div>
+            <!-- 祁煜 -->
+            <div class="character-card">
+                <img src="qiyu.png" alt="祁煜">
+                <h3>祁煜</h3>
+                <p>炽烈如火的艺术家，来自海洋文明利莫里亚，Evol为火。热情张扬，爱得热烈而执着。</p>
+            </div>
+            <!-- 夏以昼 -->
+            <div class="character-card">
+                <img src="xiayizhou.png" alt="夏以昼">
+                <h3>夏以昼</h3>
+                <p>阳光治愈的少年，温暖通透，带着纯粹的善意，是身边最安心的陪伴。Evol为引力控制</p>
+            </div>
+            <!-- 秦彻 -->
+            <div class="character-card">
+                <img src="qinche.png" alt="秦彻">
+                <h3>秦彻</h3>
+                <p>冷峻强势的N109区首领，掌控欲极强，看似冷漠，实则会用自己的方式守护你。Evol为能量操控</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 图片展示区块 -->
+    <section id="gallery">
+        <h2>试听中心</h2>
+        <div class="gallery-grid">
+            <img src="多人1.webp" alt="恋与深空海报1">
+            <img src="duoren.webp" alt="恋与深空海报2">
+            <img src="shenxinghui1.png" alt="沈星回高清图">
+            <img src="lishen1.png" alt="黎深高清图">
+            <img src="qiyu1.png" alt="祁煜高清图">
+            <img src="xiayizhou1.png" alt="夏以昼高清图">
+            <img src="qinche1.png" alt="秦彻高清图">
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>恋与深空 主题网页 | 设计参考官方素材</p>
+    </footer>
+
+    <!-- 放大弹层 -->
+    <div class="img-modal" id="imgModal">
+        <span class="close">&times;</span>
+        <img id="modalImg" src="">
+    </div>
+
+    <!-- ========== 放大功能 JS ========== -->
+    <script>
+        const modal = document.getElementById("imgModal");
+        const modalImg = document.getElementById("modalImg");
+        const closeBtn = document.querySelector(".img-modal .close");
+
+        // 给所有图片添加点击事件
+        document.querySelectorAll('img').forEach(img => {
+            if(img.src && !img.src.includes('logo.png')){
+                img.onclick = function(){
+                    modal.style.display = "flex";
+                    modalImg.src = this.src;
+                }
+            }
+        });
+
+        // 关闭
+        closeBtn.onclick = function(){
+            modal.style.display = "none";
+        }
+        modal.onclick = function(e){
+            if(e.target === modal) modal.style.display = "none";
+        }
+    </script>
+</body>
+</html>
